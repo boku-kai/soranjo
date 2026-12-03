@@ -1,0 +1,88 @@
+{
+ "id": "w183",
+ "repo": "soranjo",
+ "repository": "https://github.com/boku-kai/soranjo",
+ "title": "喪乱帖",
+ "writer": "王羲之",
+ "script": "行書・草書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1140485",
+   "title": "複製本 (1946 年)",
+   "year": 1946,
+   "source": "https://dl.ndl.go.jp/pid/1140485",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140485/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1140485/images/005.jpg",
+     "thumb": "ndl/1140485/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140485/R0000005",
+     "width": 3967,
+     "height": 2740,
+     "rect": [
+      591,
+      230,
+      1135,
+      2222
+     ]
+    },
+    {
+     "file": "ndl/1140485/images/006-1.jpg",
+     "thumb": "ndl/1140485/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140485/R0000006",
+     "width": 3967,
+     "height": 2740,
+     "rect": [
+      2186,
+      305,
+      1218,
+      2130
+     ]
+    },
+    {
+     "file": "ndl/1140485/images/006-2.jpg",
+     "thumb": "ndl/1140485/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140485/R0000006",
+     "width": 3967,
+     "height": 2740,
+     "rect": [
+      651,
+      305,
+      1269,
+      2134
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 50,
+  "books": [
+   {
+    "book": "喪乱帖・得示帖 (1946 年の複製)",
+    "year": "1946",
+    "source": "https://dl.ndl.go.jp/pid/1140485",
+    "holder": "国立国会図書館",
+    "count": 50,
+    "scripts": {
+     "行書": 23,
+     "草書": 27
+    }
+   }
+  ]
+ }
+}
